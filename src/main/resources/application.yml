@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: rikkeiexpress-audit-agent-controller
+  main:
+    banner-mode: "off"
+
+logging:
+  level:
+    root: INFO
+    com.rikkei.logistics: INFO
